@@ -1,4 +1,6 @@
-package com.github.vinizx3.arquiteturaspring.automaker;
+package com.github.vinizx3.arquiteturaspring.automaker.Entities;
+
+import com.github.vinizx3.arquiteturaspring.automaker.Status.CarStatus;
 
 import java.awt.*;
 
@@ -38,8 +40,6 @@ public class Car {
     }
 
     public CarStatus ignition(Key key){
-        if (key.getAutomaker() != this.automaker){
-            return new CarStatus("It is not possible to start the car with this key.");
-        } return new CarStatus("car started with engine: " + engine.toString());
+        return new CarStatus("car started with engine: " + engine.toString());
     }
 }

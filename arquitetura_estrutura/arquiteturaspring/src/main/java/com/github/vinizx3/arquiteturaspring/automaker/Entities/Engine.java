@@ -1,4 +1,4 @@
-package com.github.vinizx3.arquiteturaspring.automaker;
+package com.github.vinizx3.arquiteturaspring.automaker.Entities;
 
 public class Engine {
     private String model;
